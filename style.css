@@ -1,0 +1,26 @@
+.div1 {
+    font-weight: bold;
+    font-size: 24px;
+    background-color: lightblue;
+}
+
+.div2 {
+    font-weight: bold;
+    font-size: 24px;
+    background-color: lightgreen;
+}
+
+/* Default (Laptop/Desktop) */
+.div1, .div2 {
+    display: inline-block;
+    width: 45%;
+    margin: 5px;
+}
+
+/* Tablet & Mobile */
+@media (max-width: 768px) {
+    .div1, .div2 {
+        display: block;
+        width: 100%;
+    }
+}
